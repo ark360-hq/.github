@@ -16,9 +16,7 @@ Twenty years across Tier 1 property, construction and federal government (ISM an
 | **Integrations** | Access control, identity, ServiceNow, payments and line-of-business systems |
 
 ## How I build
-
-Spec-first and secure by design. One loop: discover, design, build, deploy. One build at a time.
-
+The delivery model is forward deployed engineering: embedded with your team, in your tenant, production-grade and spec-first. One loop: discover, design, build, deploy. One build at a time.
 - The human is always in command
 - Authority is delegated, bounded and auditable
 - The system is grounded in how the person actually works
