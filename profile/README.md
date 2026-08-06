@@ -9,6 +9,7 @@ Twenty years across Tier 1 property, construction and federal government (ISM an
 ## What I build
 
 | | |
+|---|---|
 | **AI agents** | Governed operator and resident assistants, task agents and copilots |
 | **Apps and platforms** | Resident and operator apps, portals and operating platforms |
 | **Automations** | Onboarding, compliance, finance and reporting |
